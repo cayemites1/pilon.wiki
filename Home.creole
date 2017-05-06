@@ -1,0 +1,27 @@
+Welcome to the pilon wiki!
+<!Doctype html>
+<html>
+<head>
+<style>
+Table,tr,td {
+Padding  :  8px ;  
+margin-bottom  :  12px ;  
+Text-decoration  :  none ;  
+Position  :  relative ;  
+background-color  :  #4682b4 ;  
+}  
+Tr.td {
+background-color  :  steelblue ;  
+Color  :  white ;  
+Margin  :  8px ;  
+}  
+td {
+padding  :  8px ;  
+border  :  1px  solid  #888 ; 
+}  
+<body>
+<header>
+<h1>production</h1>
+</header>
+</body>
+</html>
